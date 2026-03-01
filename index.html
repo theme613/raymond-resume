@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raymond Lee — Frontend Developer & AI Enthusiast</title>
+    <meta name="description" content="Raymond Lee is a self-taught frontend developer, AI/ML enthusiast, and AWS certified professional based in Malaysia. Explore his projects, skills, and achievements.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating coffee bean particles -->
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">R<span class="accent">.</span>L</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certs">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certs">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes" aria-hidden="true">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="hero-greeting">Hello, I'm</span>
+                <span class="hero-name">Raymond<br>Lee</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">
+                <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+            </p>
+            <p class="hero-desc animate-on-scroll">
+                Self-taught developer, age 19, building AI-powered web apps
+                and placing <strong>Top 20</strong> in AWS competitions.
+            </p>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat">
+                    <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Deployed</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label">AWS Certifications</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="20">0</span>
+                    <span class="stat-label">Top Finalist</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator animate-on-scroll">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">01 — About Me</span>
+                <h2 class="section-title">Passionate About<br><span class="accent">Building Things</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p class="about-lead">
+                        I'm a self-taught developer from <strong>Malaysia</strong> with hands-on experience building
+                        AI-powered web applications.
+                    </p>
+                    <p>
+                        Certified in AWS Generative AI, Machine Learning Foundations, and ML for NLP.
+                        I'm passionate about building practical tools that solve real problems using modern
+                        AI and cloud technologies.
+                    </p>
+                    <p>
+                        Currently learning through <strong>AWS Academy</strong> (2024–Present), with a focus on
+                        practical project-based learning through building and deploying real applications.
+                    </p>
+                </div>
+                <div class="about-cards animate-on-scroll">
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <span class="info-card-label">Location</span>
+                            <span class="info-card-value">Malaysia</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <span class="info-card-label">Experience</span>
+                            <span class="info-card-value">Self-Taught Developer</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                        </div>
+                        <div>
+                            <span class="info-card-label">Education</span>
+                            <span class="info-card-value">AWS Academy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">02 — Technical Skills</span>
+                <h2 class="section-title">My <span class="accent">Toolkit</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 00-7.07 17.07l1.41-1.41A8 8 0 1120 12h-2a6 6 0 10-6 6v2a8 8 0 000-16z"/><path d="M12 8v4l3 3"/></svg>
+                        </div>
+                        <h3>AI / Cloud</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AWS Services</span>
+                        <span class="skill-tag">Generative AI</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">OpenAI / Claude APIs</span>
+                    </div>
+                </div>
+                <div class="skill-category animate-on-scroll">
+                    <div class="skill-category-header">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Vibe Coding</span>
+                        <span class="skill-tag">Web3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">03 — Featured Projects</span>
+                <h2 class="section-title">Things I've <span class="accent">Built</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card animate-on-scroll" id="project-1">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://aws-ai-thumbnail-analyzer.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">AWS AI Thumbnail Analyzer</h3>
+                    <div class="project-tags-row">
+                        <span class="project-tag">AWS</span>
+                        <span class="project-tag">AI</span>
+                    </div>
+                    <p class="project-desc">
+                        AI-powered tool that analyzes and evaluates thumbnails using AWS cloud services.
+                        Built with a clean, user-friendly frontend interface for non-technical users.
+                    </p>
+                    <a href="https://aws-ai-thumbnail-analyzer.vercel.app" target="_blank" rel="noopener" class="project-cta">
+                        View Live
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card animate-on-scroll" id="project-2">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://presentation-slide-outliner.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Presentation Slide Outliner</h3>
+                    <div class="project-tags-row">
+                        <span class="project-tag">AI</span>
+                        <span class="project-tag">Productivity</span>
+                    </div>
+                    <p class="project-desc">
+                        AI-assisted app that generates structured slide outlines from user input.
+                        Helps students and professionals plan presentations faster with AI suggestions.
+                    </p>
+                    <a href="https://presentation-slide-outliner.vercel.app" target="_blank" rel="noopener" class="project-cta">
+                        View Live
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card animate-on-scroll" id="project-3">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://web3-gas-tracker.vercel.app" target="_blank" rel="noopener" class="project-link" aria-label="Live demo">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Web3 Gas Tracker</h3>
+                    <div class="project-tags-row">
+                        <span class="project-tag">Web3</span>
+                        <span class="project-tag">Blockchain</span>
+                    </div>
+                    <p class="project-desc">
+                        Real-time Ethereum gas price tracker for Web3 users and crypto developers.
+                        Clean, responsive UI with live data updates from blockchain APIs.
+                    </p>
+                    <a href="https://web3-gas-tracker.vercel.app" target="_blank" rel="noopener" class="project-cta">
+                        View Live
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section section-alt" id="certs">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">04 — Certifications & Achievements</span>
+                <h2 class="section-title">Recognized <span class="accent">Excellence</span></h2>
+            </div>
+            <div class="certs-timeline">
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-dot"></div>
+                    <div class="cert-card">
+                        <div class="cert-badge">AWS</div>
+                        <h3>Generative AI Foundations</h3>
+                        <p>Amazon Web Services — AWS Academy</p>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-dot"></div>
+                    <div class="cert-card">
+                        <div class="cert-badge">AWS</div>
+                        <h3>Machine Learning Foundations</h3>
+                        <p>Amazon Web Services — AWS Academy</p>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-dot"></div>
+                    <div class="cert-card">
+                        <div class="cert-badge">AWS</div>
+                        <h3>Machine Learning for NLP</h3>
+                        <p>Amazon Web Services — AWS Academy</p>
+                    </div>
+                </div>
+                <div class="cert-item animate-on-scroll">
+                    <div class="cert-dot"></div>
+                    <div class="cert-card">
+                        <div class="cert-badge trophy">🏆</div>
+                        <h3>Top 20 Finalist</h3>
+                        <p>AWS Competition — Out of hundreds of participants</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact-content animate-on-scroll">
+                <span class="section-tag">05 — Get In Touch</span>
+                <h2 class="section-title contact-title">Let's Work<br><span class="accent">Together</span></h2>
+                <p class="contact-desc">
+                    I'm always excited to collaborate on interesting projects and explore new opportunities.
+                    Feel free to reach out!
+                </p>
+                <div class="contact-links">
+                    <a href="https://github.com/theme613" target="_blank" rel="noopener" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/theme613" target="_blank" rel="noopener" class="contact-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Raymond Lee. Built with ☕ and passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
